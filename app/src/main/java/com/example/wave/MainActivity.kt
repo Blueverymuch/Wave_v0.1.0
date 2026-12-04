@@ -261,9 +261,9 @@ fun WaveScreen() {
                 ) {
                     Text(
                         when {
-                            !hasMicPermission -> "마이크 권한 허용"
-                            isListening -> "멈추기"
-                            else -> "듣기 시작"
+                            !hasMicPermission -> "Accept permission"
+                            isListening -> "Stop"
+                            else -> "Listen"
                         }
                     )
                 }
